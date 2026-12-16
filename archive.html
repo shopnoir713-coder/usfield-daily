@@ -1,0 +1,5 @@
+---
+layout: default
+title: 전체 발행호
+---
+<h1>전체 발행호</h1>{% for post in site.posts %}<a class="row" href="{{ post.url | relative_url }}"><small>{{ post.date | date: "%Y-%m-%d" }}</small><b>{{ post.title | escape }}</b> ↗</a>{% endfor %}

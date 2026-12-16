@@ -1,0 +1,7 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>미국현장</title><link>https://shopnoir713-coder.github.io/usfield-daily/</link><language>ko-KR</language><description>미국 사업을 한국에서 시험하는 방법</description>
+{% for post in site.posts limit:60 %}<item><title>{{ post.title | xml_escape }}</title><link>{{ post.url | absolute_url }}</link><guid>{{ post.url | absolute_url }}</guid><pubDate>{{ post.date | date_to_rfc822 }}</pubDate><description>{{ post.summary | xml_escape }}{{ post.content | split: '<!--CALC-->' | first | xml_escape }}</description></item>{% endfor %}
+</channel></rss>

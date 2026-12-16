@@ -1,0 +1,6 @@
+title: 미국현장
+url: https://shopnoir713-coder.github.io
+baseurl: /usfield-daily
+timezone: Asia/Seoul
+future: true
+permalink: /:year-:month-:day.html
